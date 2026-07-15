@@ -1,0 +1,7 @@
+{
+  "id": "signal-bean",
+  "displayName": "信号豆",
+  "description": "一只用红黄绿灯清楚表达工作状态的圆角交通信号灯小机器人。",
+  "spriteVersionNumber": 2,
+  "spritesheetPath": "spritesheet.webp"
+}

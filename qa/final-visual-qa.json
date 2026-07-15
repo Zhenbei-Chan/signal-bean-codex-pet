@@ -1,0 +1,12 @@
+{
+  "petId": "signal-bean",
+  "visualQa": "pass",
+  "qaNote": "Identity, style, silhouette, proportions, state colors and motions remain coherent across rows 0-10, with clear cardinal directions, no visible reversal or size snap, and authoritative blind/V2 validation passing.",
+  "repairRows": [],
+  "repairNotes": "none",
+  "reviewWarnings": [
+    "Accepted intermediate blind ambiguity at 022.5 horizontal, 045/067.5 vertical, and 225/247.5 vertical after labeled normal-size loop review.",
+    "Continuity hole warnings are normal arm/leg negative space.",
+    "Diff outliers at 045 to 067.5, 112.5 to 135, and 157.5 to 180 show no visible snap, scale pop, seam, or identity drift."
+  ]
+}
